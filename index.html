@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; connect-src 'self'; form-action 'none'; base-uri 'none'">
+<title>상하이 · 항저우 국외탐방 워크북</title>
+<meta name="description" content="「폰프리 100일의 기적」 우수 실천 학생 국외탐방 워크북. 책처럼 넘기고, 바로 쓰고, 밑줄 긋습니다.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:title" content="상하이 · 항저우 국외탐방 워크북">
+<meta property="og:description" content="책처럼 넘기고, 바로 쓰고, 밑줄 긋습니다.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://zzombie04.github.io/phonefree-workbook/assets/og.jpg">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" as="image" href="pages/p01.webp?v=c71c3930">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header id="top">
+  <div class="side">
+    <button id="bToc" class="ib" aria-label="차례" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></button>
+    <h1>상하이 · 항저우 국외탐방 워크북</h1>
+  </div>
+  <form id="pager" autocomplete="off">
+    <button type="button" id="bPrev2" class="ib sm" aria-label="이전 쪽"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <label><input id="iPage" inputmode="numeric" aria-label="쪽 번호" value="1"><span id="tPage">/ 52</span></label>
+    <button type="button" id="bNext2" class="ib sm" aria-label="다음 쪽"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  </form>
+  <div class="side end">
+    <div class="zoom"><button id="bOut" class="ib" aria-label="축소"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button><button id="bFit" aria-label="화면에 맞추기">100%</button><button id="bIn" class="ib" aria-label="확대"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div>
+    <button id="bFull" class="ib" aria-label="전체 화면"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+    <button id="bMore" class="ib" aria-label="더 보기" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="3"/></svg></button>
+  </div>
+</header>
+
+<main id="stage" aria-label="워크북">
+  <div id="book">
+    <div class="shade l"></div><div class="shade r"></div>
+    <div class="edge l"></div><div class="edge r"></div>
+    <div class="leaf l"><div class="pic"></div><canvas class="hl"></canvas><canvas class="ink"></canvas><canvas class="live"></canvas><div class="links"></div><i class="gutter"></i></div>
+    <div class="leaf r"><div class="pic"></div><canvas class="hl"></canvas><canvas class="ink"></canvas><canvas class="live"></canvas><div class="links"></div><i class="gutter"></i></div>
+  </div>
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div id="cur" aria-hidden="true"></div>
+  <button id="bPrev" class="turn" aria-label="이전 쪽"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button id="bNext" class="turn" aria-label="다음 쪽"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+</main>
+
+<div id="tray" role="toolbar" aria-label="필기구">
+  <div class="tools">
+    <button class="tool on" data-t="hand" aria-pressed="true"><svg viewBox="0 0 40 72"><path class="hand" d="M13 33V17.5a2.6 2.6 0 0 1 5.2 0V29 13.5a2.6 2.6 0 0 1 5.2 0V29 16a2.6 2.6 0 0 1 5.2 0v14 -8.5a2.5 2.5 0 0 1 5 0V42c0 9-5 14-12.500 14-6 0-9.500-3-12-8l-5-10.500c-1.600-3.500 2.600-6 4.900-3.300z"/></svg><b>넘기기</b></button>
+    <button class="tool" data-t="pen"><svg viewBox="0 0 40 72"><path d="M20 4l3 8h-6z" fill="var(--c)"/><path d="M17 12h6l3.500 11h-13z" fill="#D8DCE5"/><path d="M13 23h14v49H13z" fill="#0C1F75"/><path d="M13 23h4.500v49H13z" fill="#2A3F9E"/><path d="M13 29h14v3H13z" fill="var(--c)"/></svg><b>펜</b></button>
+    <button class="tool" data-t="hl"><svg viewBox="0 0 40 72"><path d="M14.500 15V8.500L25.500 4v11z" fill="var(--h)"/><path d="M13 15h14l2 9H11z" fill="#39435C"/><path d="M9.500 24h21v48h-21z" fill="var(--h)"/><path d="M9.500 24h6v48h-6z" fill="#fff" opacity=".35"/><path d="M9.500 34h21v5h-21z" fill="#fff" opacity=".75"/></svg><b>형광펜</b></button>
+    <button class="tool" data-t="ul"><svg viewBox="0 0 40 72"><path d="M9 14h22v58H9z" fill="#F3F5F9" stroke="#AEB6C6"/><path d="M9 20h8M9 26h5M9 32h8M9 38h5M9 44h8M9 50h5" stroke="#8790A5" stroke-width="1.300"/><path d="M7 9h26" stroke="var(--c)" stroke-width="3.200" stroke-linecap="round"/></svg><b>밑줄</b></button>
+    <button class="tool" data-t="tx"><svg viewBox="0 0 40 72"><path d="M7 10h26v62H7z" fill="#fff" stroke="#AEB6C6"/><path d="M13 19h8.500c0 7-3 11-8 13.500M27 17v18M27 25h3.500" fill="none" stroke="var(--c)" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg><b>글자</b></button>
+    <button class="tool" data-t="er"><svg viewBox="0 0 40 72"><path d="M9 14a5 5 0 0 1 5-5h12a5 5 0 0 1 5 5v14H9z" fill="#fff" stroke="#AEB6C6"/><path d="M7.500 27h25v45h-25z" fill="#0C1F75"/><path d="M7.500 27H15v45H7.500z" fill="#2A3F9E"/><path d="M7.500 33h25v4h-25z" fill="#fff"/></svg><b>지우개</b></button>
+  </div>
+  <div class="opts" hidden><div id="cols" role="group" aria-label="색"></div><div id="sizes" role="group" aria-label="굵기"></div></div>
+  <div class="hist"><button id="bUndo" class="ib" aria-label="되돌리기" disabled><svg viewBox="0 0 24 24"><path d="M9 7L4 12l5 5M4 12h10a6 6 0 0 1 0 12" transform="translate(0 -3)"/></svg></button><button id="bRedo" class="ib" aria-label="다시 하기" disabled><svg viewBox="0 0 24 24"><path d="M15 7l5 5-5 5M20 12H10a6 6 0 0 0 0 12" transform="translate(0 -3)"/></svg></button></div>
+</div>
+
+<nav id="toc" aria-label="차례" inert></nav>
+<div id="menu" role="menu" hidden>
+  <button role="menuitem" data-m="clear">이 쪽 필기 지우기</button>
+  <button role="menuitem" data-m="clearall">모든 필기 지우기</button>
+  <hr>
+  <button role="menuitem" data-m="pdf">필기 담아 PDF로 저장</button>
+  <button role="menuitem" data-m="save">내 필기 파일로 내려받기</button>
+  <button role="menuitem" data-m="load">필기 파일 불러오기</button>
+  <hr>
+  <button role="menuitemcheckbox" data-m="sound" aria-checked="false">넘기는 소리</button>
+  <button role="menuitem" data-m="offline">인터넷 없이 보기 <small>6MB</small></button>
+  <p>필기는 이 기기에만 저장돼요.</p>
+  <a href="https://joo.is/AI%EB%A6%AC%EC%B9%98%EC%8C%A4" target="_blank" rel="noopener">만든 사람 AI리치쌤 · joo.is/AI리치쌤</a>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="ask"><p></p><div><button value="n">취소</button><button value="y" class="go">지우기</button></div></dialog>
+<input id="file" type="file" accept=".json,application/json" hidden>
+<div id="print" aria-hidden="true"></div>
+<noscript>이 책은 자바스크립트를 켜야 볼 수 있어요.</noscript>
+<script src="data.js"></script>
+<script src="curl.js"></script>
+<script src="ink.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
